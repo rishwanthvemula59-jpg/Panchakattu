@@ -31,7 +31,7 @@ const menuItems: MenuItem[] = [
     description: "Soft steamed idlis spiced with aromatic red podi and rich ghee. Served with traditional coconut chutney.",
     tag: "Signature Special",
     price: "₹75",
-    image: "https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=600&q=80",
+    image: "/images/neyyi-karam-idly.jpg",
     ingredients: ["Spicy Podi", "Pure Ghee", "Fresh Chutney"],
     isBestSeller: true,
     spiceLevel: 2,

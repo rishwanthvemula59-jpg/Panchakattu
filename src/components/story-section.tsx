@@ -175,7 +175,7 @@ export default function StorySection() {
                   <div className="w-full h-full rounded-lg overflow-hidden">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
-                      src="https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=800&q=80"
+                      src="/images/neyyi-karam-idly.jpg"
                       alt="Neyyi Kaaram Idli"
                       className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
                     />

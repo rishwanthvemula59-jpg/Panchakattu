@@ -7,7 +7,7 @@ const galleryItems = [
   {
     title: "Neyyi Kaaram Idly",
     category: "Signature Dish",
-    img: "https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=800&q=80",
+    img: "/images/neyyi-karam-idly.jpg",
   },
   {
     title: "Bubbling Pure Ghee",
