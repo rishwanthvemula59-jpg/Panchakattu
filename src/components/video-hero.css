@@ -1,0 +1,47 @@
+.video-hero {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  isolation: isolate; /* keeps overlay/content stacking predictable */
+}
+
+.video-hero__media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: 0;
+}
+
+.video-hero__overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  /* Reduced opacities to make the video appear extremely clear and bright (like crystal) 
+     while keeping text elements readable at the bottom of the section. */
+  background: linear-gradient(
+    180deg,
+    rgba(15, 8, 4, 0.15) 0%,
+    rgba(15, 8, 4, 0.35) 55%,
+    rgba(15, 8, 4, 0.72) 100%
+  );
+}
+
+.video-hero__content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .video-hero__media {
+    display: none;
+  }
+}

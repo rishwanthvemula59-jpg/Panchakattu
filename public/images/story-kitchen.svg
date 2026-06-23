@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#efe2cc"/>
+      <stop offset="100%" stop-color="#dcc9a8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#wall)"/>
+  <path d="M120 700 V330 C120 190 210 110 300 110 C390 110 480 190 480 330 V700" fill="none" stroke="#b3863a" stroke-width="4"/>
+  <path d="M150 700 V340 C150 215 225 140 300 140 C375 140 450 215 450 340 V700" fill="#2b221b" opacity="0.85"/>
+  <circle cx="300" cy="430" r="46" fill="#c98a4b"/>
+  <rect x="240" y="510" width="120" height="14" rx="7" fill="#8d4e2f"/>
+  <path d="M285 360 q15 -30 30 0 q-15 18 -30 0" fill="#e0a55c"/>
+  <text x="300" y="725" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#75685d">Replace with founder / kitchen photo</text>
+</svg>
