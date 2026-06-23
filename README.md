@@ -1,4 +1,4 @@
-# BVR Bangaru Vakili — Family Restaurant Website
+# Panchakattu Dosa
 
 Premium South Indian restaurant homepage. Next.js 14 (App Router) + Tailwind CSS + Framer Motion + Swiper.
 
